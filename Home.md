@@ -1,0 +1,3 @@
+Welcome to the specs-3 wiki!
+MPT is developing a series of cross-domain and cross-platform plug-ins, compiler tools libraries and other useful information toward building an interoperable framework for the PDP and other cancer research and actual treatment methods for machine learning, attribution and coordination of the entire MPT blockchain and community in direct relationships with the other Blockchain protocols and communities who are aligned in so many aspects while also sharing so many vital and powerful computational and human resources.
+This Ethereum specification is an excellent example of a necessary tooling for our work. 
